@@ -1,0 +1,7 @@
+{
+  "name": "node-automation-worker",
+  "description": "Handles automated Node.js tasks for the ai-project repository",
+  "entrypoint": "server.js",
+  "capabilities": ["http-server", "data-processing"],
+  "mode": "autonomous"
+}
